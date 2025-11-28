@@ -58,7 +58,7 @@ function App() {
 
       <Controls query={query} setQuery={setQuery} fetchWeather={fetchWeather} />
 
-      {/* <WeatherGrid weather={weather} query={query} heavyHistory={heavyHistory}/> */}
+      <WeatherGrid weather={weather} query={query} heavyHistory={heavyHistory}/>
 
       <Footer status={status} logs={logs}/> 
     </div>
